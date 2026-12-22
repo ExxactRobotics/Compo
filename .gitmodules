@@ -27,7 +27,7 @@
 	url = git@github.com:ArthurMargerit/CompoMe_Zmq.git
 [submodule "Test/gen/cpp_before/CompoMe_Http"]
 	path = Test/gen/cpp_before/CompoMe_Http
-	url = git@github.com:ArthurMargerit/CompoMe_Http.git
+	url = git@github.com:ExxactRobotics/CompoMe_Http.git
 [submodule "Test/gen/cpp_before/CompoMe_Https"]
 	path = Test/gen/cpp_before/CompoMe_Https
 	url = git@github.com:ArthurMargerit/CompoMe_Https.git
